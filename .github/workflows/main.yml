@@ -1,4 +1,4 @@
-```yaml
+
 name: Build and Push Docker Image
 
 on:
@@ -12,7 +12,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -33,4 +32,3 @@ jobs:
           context: .
           push: ${{ github.event_name == 'push' }}
           tags: archnachimrani/archna-devops:latest
-```
